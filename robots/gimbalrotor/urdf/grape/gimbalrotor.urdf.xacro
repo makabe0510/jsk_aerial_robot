@@ -80,7 +80,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="package://gimbalrotor/urdf/grape/meshes/main_body.stl"/>
+        <mesh filename="package://gimbalrotor/urdf/grape/meshes/visual/main_body.stl"/>
       </geometry>
       <material name="__unnamed_material_1"/>
       <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
@@ -99,7 +99,7 @@
     <xacro:gimbal_module_inertial/>
     <visual>
       <geometry>
-        <mesh filename="package://gimbalrotor/urdf/grape/meshes/gimbal1_link.stl"/>
+        <mesh filename="package://gimbalrotor/urdf/grape/meshes/visual/gimbal_link.stl"/>
       </geometry>
       <material name="__unnamed_material_2"/>
       <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
@@ -126,7 +126,7 @@
     <xacro:gimbal_module_inertial/>
     <visual>
       <geometry>
-        <mesh filename="package://gimbalrotor/urdf/grape/meshes/gimbal2_link.stl"/>
+        <mesh filename="package://gimbalrotor/urdf/grape/meshes/visual/gimbal_link.stl"/>
       </geometry>
       <material name="__unnamed_material_4"/>
       <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
@@ -153,7 +153,7 @@
     <xacro:gimbal_module_inertial/>
     <visual>
       <geometry>
-        <mesh filename="package://gimbalrotor/urdf/grape/meshes/gimbal3_link.stl"/>
+        <mesh filename="package://gimbalrotor/urdf/grape/meshes/visual/gimbal_link.stl"/>
       </geometry>
       <material name="__unnamed_material_6"/>
       <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
@@ -180,7 +180,7 @@
     <xacro:gimbal_module_inertial/>
     <visual>
       <geometry>
-        <mesh filename="package://gimbalrotor/urdf/grape/meshes/gimbal4_link.stl"/>
+        <mesh filename="package://gimbalrotor/urdf/grape/meshes/visual/gimbal_link.stl"/>
       </geometry>
       <material name="__unnamed_material_8"/>
       <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0"/>
